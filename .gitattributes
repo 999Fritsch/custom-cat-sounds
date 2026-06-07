@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Treat audio/image assets as binary so they are never line-ending normalized
+*.ogg binary
+*.png binary

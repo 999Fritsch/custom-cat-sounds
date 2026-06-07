@@ -1,0 +1,3 @@
+# Put your raw/source audio here (.wav, .mp3, .ogg, .flac, .m4a, .aiff).
+# Name each file after its cat sound event, e.g. ambient.wav, hiss.mp3 ...
+# Then run tools/convert.ps1 (or tools/convert.sh) to produce the .ogg files.

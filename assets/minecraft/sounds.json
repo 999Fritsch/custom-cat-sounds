@@ -1,0 +1,47 @@
+{
+  "entity.cat.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.ambient",
+    "sounds": ["custom/cat/ambient1", "custom/cat/ambient2", "custom/cat/ambient3"]
+  },
+  "entity.cat.stray_ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.ambient",
+    "sounds": ["custom/cat/stray_ambient1", "custom/cat/stray_ambient2", "custom/cat/stray_ambient3"]
+  },
+  "entity.cat.hiss": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.hiss",
+    "sounds": ["custom/cat/hiss1"]
+  },
+  "entity.cat.purr": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.purr",
+    "sounds": ["custom/cat/purr1"]
+  },
+  "entity.cat.purreow": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.purreow",
+    "sounds": ["custom/cat/purreow1", "custom/cat/purreow2"]
+  },
+  "entity.cat.eat": {
+    "replace": true,
+    "subtitle": "subtitles.entity.generic.eat",
+    "sounds": ["custom/cat/eat1"]
+  },
+  "entity.cat.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.hurt",
+    "sounds": ["custom/cat/hurt1", "custom/cat/hurt2"]
+  },
+  "entity.cat.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.death",
+    "sounds": ["custom/cat/death1"]
+  },
+  "entity.cat.beg_for_food": {
+    "replace": true,
+    "subtitle": "subtitles.entity.cat.beg_for_food",
+    "sounds": ["custom/cat/beg1", "custom/cat/beg2"]
+  }
+}

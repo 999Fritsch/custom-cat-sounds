@@ -1,0 +1,6 @@
+# Build artifact — the distributable zip is attached to GitHub Releases, not committed
+custom-cat-sounds.zip
+*.zip
+
+# Local test scratch
+.tmptest/
